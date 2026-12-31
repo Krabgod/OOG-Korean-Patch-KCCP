@@ -1,0 +1,12 @@
+{
+  "name": "OOG Korean Patch",
+  "version": "0.3.45",
+  "authors": [
+    "렛푸 (Operation: Open Gateway)"
+  ],
+  "requireScripts": true,
+  "url": "https://github.com/Krabgod/OOG-Korean-Patch-KCCP",
+  "updateUrl": "https://raw.githubusercontent.com/Krabgod/OOG-Korean-Patch-KCCP/master/KO-patch.mod.json",
+  "downloadUrl": "https://github.com/Krabgod/OOG-Korean-Patch-KCCP/archive/master.zip",
+  "size": 1219811017
+}

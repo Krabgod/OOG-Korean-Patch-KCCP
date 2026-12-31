@@ -1,0 +1,219 @@
+해역·UI·적함 등의 일본어 대조 키와 구조 참고 · https://github.com/Oradimi/KanColle-English-Patch-KCCP
+원정 일본어 대조 · Oradimi/KanColle-English-Patch-KCCP ignore-expedition_desc.json
+임무 제목과 설명 · KC3Kai/kc3-translations data/jp/quests.json 및 data/kr/quests.json. 한국어 표기와 문장, 줄바꿈을 조정하고 누락분을 번역함. 보상 아이템 대조 · data/jp/useitems.json, data/kr/useitems.json. 과거 한정 임무 및 표기 대조 · Oradimi/KanColle-English-Patch-KCCP ignore-_quests.json.
+장비 도감 대조 · https://github.com/kcwiki/wiki (Main/Sandbox!Equipment Descriptions.wikitext) 및 https://github.com/yukikuri/akashi-list (detail/wNNN.html). 기본 사전은 001~100번을 원문과 대조해 상세히 번역했으며, 나머지 484건은 요약입니다. 원문에 담긴 장비 운용 정보는 현재 게임의 사양과 다를 수 있습니다.
+https://github.com/Tibowl/KCCacheProxy
+
+The MIT License (MIT)
+
+Copyright (c) 2015-2021 KC3改
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+MIT License
+
+Copyright (c) 2021-2022 Oradimi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name Pretendard.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+
+작업실 미리보기 · PixiJS 6.5.10
+The MIT License
+
+Copyright (c) 2013-2023 Mathew Groves, Chad Engler
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+0.3.20: 입거·근대화 개수 공통 확인창, 장비 기본명 정확 일치 번역 추가. 기존 번역에 덧붙임.
+
+0.3.20: 원정 귀환(함대명 유지), 입거 완료 알림과 장비 보관·해체 안내 번역 추가.
+
+0.3.20: 입거·근대화 개수 공통 확인문을 공백/CRLF/줄바꿈 변형도 인식하도록 보강.
+
+0.3.20: 사진에서 확인된 아이템 설명·이라코 설명·가구 코인 문구 추가.
+
+0.3.20: 공개 master 기준 보유 아이템 및 유료 상점 전체 이름·설명 번역. 원본 105 ID/32 ID 중 공란 보존. 원문 데이터 참고 https://github.com/Nishisonic/gkcoi/blob/master/static/START2.json
+
+0.3.20: 공개 master 기준 가구 683종의 이름과 설명 전체 한글화. 원문 줄바꿈 변형 지원.
+
+0.3.20: 근대화 개수 재료 목록의 함종 [함명] 묶음 한글화 (기존 사전 이용).
+
+0.3.20: 공창 건조 완료 알림 한글화 (괄호·공백·마침표 변형 포함).
+
+0.3.20: 원정 함대 기함 정보의 대괄호 함명 조합 한글화. 기존 함명 사전과 연동.
+
+0.3.20: 장비명 17건의 전각 기호·공백 표기 변형 한글화 및 작업실 내장 런타임 동기화.
+
+0.3.20: 아이템 명칭 고속 수복재 통일(아이템 상점 및 자재 수량 포함). 고속 수리 동작명 유지.
+
+0.3.20: 함선 입수 말풍선의 글자별 연출 시작 전에 전체 입수 문구를 번역하도록 보정 (함명 선치환으로 문장이 혼합되는 오류 방지).
+
+
+v0.3.21: 획득 대사의 확인된 원문 표기 차이 및 줄 단위 표시를 보완했습니다. 확인되지 않은 획득 대사에는 함명 부분 치환을 하지 않아 원문 타이프라이터가 유지됩니다. 카스미, 시키나미, 치토세 및 전체 등록 획득 대사 회귀 검증 완료 (오프라인 모의 UI 테스트).
+
+
+v0.3.22: 선물상자 개봉 팝업에서 확인된 두 줄 안내와 개별 행을 추가 번역했습니다. 기존 획득 대사·UI 버튼 변경은 유지합니다.
+
+
+v0.3.23: 개장 요구자재의 인용부호·수량·줄바꿈을 보존하는 전체 목록 번역을 추가했습니다. 확인된 자재에만 적용합니다. 기지항공대 기본 제1~3 명칭의 표시용 번역을 추가했습니다(편집값이나 저장값은 수정하지 않습니다).
+
+
+v0.3.24: 치쿠마 획득 대사의 실제 원문 숫자 표기(二/２/2)를 같은 승인 번역으로 연결했습니다. 이전 동작은 유지합니다.
+
+획득 대사에 한해 番艦 직전 숫자 표기가 다른 전체 문장이 유일하게 일치하면 동일 승인 번역을 사용합니다. 충돌하면 보류하며 일반 UI나 저장 데이터에는 적용하지 않습니다.
+
+2026-12-26 release 0.3.29. See main release README for current coverage and caveats.
+
+v0.3.31: 대파 경고의 줄바꿈 및 표시 애니메이션, 보급·수리 부족, 함대 편성·원정 중 경고, 보상 수량과 장비 보유 한도, 개발·개수 및 훈장 교환 확인문을 보완했습니다. 일반 해역/EO의 확인된 적 함대명은 적 함대 결과 표시에서만 번역하며 아군·연습 상대의 사용자 지정 함대명은 유지합니다. 중국어 패치의 공개 일본어 키 목록을 대조 자료로 참고했습니다(https://github.com/asaico/Kancolle_to_CHS/tree/b79e3f957d165c536fadefa689f4078fcd4a1e21/text/text). 모든 신규 해역/이벤트/사용자별 실제 화면을 확인한 것은 아닙니다.
+v0.3.37: 획득 대사에 한하여 원본과 표기 차이로 매칭되지 않는 완전한 문장을 고유 키로 연결하고 후부키·시키나미 검증 사례를 추가. 미확인 문장이나 일반 UI, 서버 데이터는 변경하지 않습니다. 실제 인게임 재검수 대기.
+
+v0.3.38: Tibowl/api_start2 공개 마스터(고정 blob 082830b44beb5b2dcfb88febaad8e52110406dd0) 아군 875개 ID 중 실제 api_getmes 335개를 대조. 기존 294개와 공란 540개를 보존하고 41개 누락 원문을 획득 화면 전용으로 추가 번역. 사전 일반 UI·서버 통신 변경 없음. 실제 온라인 게임 재검수 대기.
+
+[0.3.39] 2026-12-27 신규 임무 6종(기간한정 5종·상설 1종) 이름 및 설명 추가; 같은 원문 제목 4종 연도 2025→2026 갱신.
